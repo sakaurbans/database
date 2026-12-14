@@ -15,7 +15,9 @@
   "blocklist": [
     "anjeng"
   ],
-  "filters": {},
+  "filters": {
+    "monyet kau": "apa"
+  },
   "warns": {},
   "muted": [
     8517150569
