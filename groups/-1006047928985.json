@@ -12,7 +12,9 @@
   "forcesub": [
     -1004462249424
   ],
-  "blocklist": [],
+  "blocklist": [
+    "anjeng"
+  ],
   "filters": {},
   "warns": {},
   "muted": [
