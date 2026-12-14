@@ -5,7 +5,7 @@
   "goodbye": {
     "enabled": false
   },
-  "antifoto": true,
+  "antifoto": false,
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
