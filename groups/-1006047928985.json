@@ -18,7 +18,9 @@
   "filters": {
     "monyet kau": "apa"
   },
-  "warns": {},
+  "warns": {
+    "8706075594": 1
+  },
   "muted": [
     8517150569
   ],
