@@ -21,7 +21,9 @@
     "apasih": "BLA BLA BLA"
   },
   "warns": {},
-  "muted": [],
+  "muted": [
+    8706075594
+  ],
   "seen_members": [
     1582961682,
     8517150569,
