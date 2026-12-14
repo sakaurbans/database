@@ -10,7 +10,8 @@
   "antipesan": false,
   "antiforward": true,
   "forcesub": [
-    -1004462249424
+    -1004462249424,
+    -1003727478138
   ],
   "blocklist": [
     "anjeng"
