@@ -8,7 +8,7 @@
     "role": "reseller",
     "name": "reseller sc bug winter",
     "price": "Rp 70.000",
-    "stage": "pending_order",
+    "stage": "awaiting_proof",
     "createdAt": 1797351622898
   }
 ]
