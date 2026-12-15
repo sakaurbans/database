@@ -1,32 +1,20 @@
 {
   "welcome": {
-    "enabled": true
+    "enabled": false
   },
   "goodbye": {
-    "enabled": true
+    "enabled": false
   },
   "antifoto": false,
   "antivideo": false,
   "antipesan": false,
-  "antiforward": true,
-  "forcesub": [
-    -1004462249424,
-    -1003727478138
-  ],
-  "blocklist": [
-    "anjeng"
-  ],
-  "filters": {
-    "monyet kau": "apa",
-    "apasih": "BLA BLA BLA"
-  },
+  "antiforward": false,
+  "forcesub": [],
+  "blocklist": [],
+  "filters": {},
   "warns": {},
   "muted": [],
   "seen_members": [
-    1582961682,
-    8517150569,
-    8706075594,
-    9181815723,
-    1189546122
+    8706075594
   ]
 }
