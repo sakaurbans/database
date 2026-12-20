@@ -1,9 +1,9 @@
 {
   "welcome": {
-    "enabled": true
+    "enabled": false
   },
   "goodbye": {
-    "enabled": true
+    "enabled": false
   },
   "antifoto": false,
   "antivideo": false,
@@ -15,9 +15,6 @@
   "warns": {},
   "muted": [],
   "seen_members": [
-    8706075594,
-    1189546122,
-    1582961682,
-    8517150569
+    1582961682
   ]
 }
