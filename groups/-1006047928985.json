@@ -1,6 +1,6 @@
 {
   "welcome": {
-    "enabled": false
+    "enabled": true
   },
   "goodbye": {
     "enabled": false
