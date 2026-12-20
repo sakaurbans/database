@@ -8,7 +8,7 @@
   "antifoto": false,
   "antivideo": false,
   "antipesan": false,
-  "antiforward": false,
+  "antiforward": true,
   "forcesub": [],
   "blocklist": [
     "anjeng"
