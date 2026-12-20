@@ -10,7 +10,9 @@
   "antipesan": false,
   "antiforward": false,
   "forcesub": [],
-  "blocklist": [],
+  "blocklist": [
+    "anjeng"
+  ],
   "filters": {},
   "warns": {},
   "muted": [],
