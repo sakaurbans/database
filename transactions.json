@@ -1,21 +1,5 @@
 {
-  "pendingOrders": [
-    [
-      6777103136,
-      {
-        "orderId": "6777103136_1797860304030",
-        "buyerId": 6777103136,
-        "buyerName": "riii",
-        "buyerUsername": "@keonestt",
-        "type": "owner",
-        "name": "owner permanent",
-        "price": "Rp 20.000",
-        "days": null,
-        "permanent": true,
-        "createdAt": 1797860304030
-      }
-    ]
-  ],
+  "pendingOrders": [],
   "awaitingProofUsers": [],
   "devReviewOrders": [],
   "awaitingTokenUsers": [],
