@@ -1,9 +1,10 @@
 {
   "pendingOrders": [],
   "awaitingProofUsers": [],
-  "devReviewOrders": [
+  "devReviewOrders": [],
+  "awaitingTokenUsers": [
     [
-      "8706075594_1797971570878",
+      8706075594,
       {
         "orderId": "8706075594_1797971570878",
         "buyerId": 8706075594,
@@ -17,7 +18,6 @@
       }
     ]
   ],
-  "awaitingTokenUsers": [],
   "awaitingPanelNameUsers": [],
   "pendingGroupInvites": [],
   "activeInviteLinks": []
