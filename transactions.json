@@ -1,7 +1,9 @@
 {
-  "pendingOrders": [
+  "pendingOrders": [],
+  "awaitingProofUsers": [],
+  "devReviewOrders": [
     [
-      8706075594,
+      "8706075594_1797971570878",
       {
         "orderId": "8706075594_1797971570878",
         "buyerId": 8706075594,
@@ -15,23 +17,6 @@
       }
     ]
   ],
-  "awaitingProofUsers": [
-    [
-      8706075594,
-      {
-        "orderId": "8706075594_1797971570878",
-        "buyerId": 8706075594,
-        "buyerName": "Mancap",
-        "buyerUsername": "@Hahhauahah",
-        "type": "sc_bug_winter",
-        "role": null,
-        "name": "script bug winter",
-        "price": "Rp 20.000",
-        "createdAt": 1797971570879
-      }
-    ]
-  ],
-  "devReviewOrders": [],
   "awaitingTokenUsers": [],
   "awaitingPanelNameUsers": [],
   "pendingGroupInvites": [],
