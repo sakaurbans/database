@@ -18,7 +18,9 @@
   "blocklist": [],
   "filters": {},
   "warns": {},
-  "muted": [],
+  "muted": [
+    8473853554
+  ],
   "seen_members": [
     1582961682,
     8964014506,
