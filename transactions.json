@@ -16,7 +16,23 @@
       }
     ]
   ],
-  "awaitingProofUsers": [],
+  "awaitingProofUsers": [
+    [
+      8706075594,
+      {
+        "orderId": "8706075594_1798052632822",
+        "buyerId": 8706075594,
+        "buyerName": "Mancap",
+        "buyerUsername": "@Hahhauahah",
+        "type": "premium",
+        "name": "premium permanent",
+        "price": "Rp 12.000",
+        "days": null,
+        "permanent": true,
+        "createdAt": 1798052632823
+      }
+    ]
+  ],
   "devReviewOrders": [],
   "awaitingPanelNameUsers": []
 }
