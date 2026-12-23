@@ -5,14 +5,5 @@
   "awaitingTokenUsers": [],
   "awaitingPanelNameUsers": [],
   "pendingGroupInvites": [],
-  "activeInviteLinks": [
-    [
-      8706075594,
-      {
-        "inviteLink": "https://t.me/+9uATQ5esqeRmOWNl",
-        "role": "free_update",
-        "buyerId": 8706075594
-      }
-    ]
-  ]
+  "activeInviteLinks": []
 }
