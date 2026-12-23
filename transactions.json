@@ -1,9 +1,10 @@
 {
   "pendingOrders": [],
   "awaitingProofUsers": [],
-  "devReviewOrders": [
+  "devReviewOrders": [],
+  "awaitingPanelNameUsers": [
     [
-      "8706075594_1798053670037",
+      8706075594,
       {
         "orderId": "8706075594_1798053670037",
         "buyerId": 8706075594,
@@ -15,6 +16,5 @@
         "createdAt": 1798053670037
       }
     ]
-  ],
-  "awaitingPanelNameUsers": []
+  ]
 }
