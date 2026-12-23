@@ -4,18 +4,6 @@
   "devReviewOrders": [],
   "awaitingTokenUsers": [],
   "awaitingPanelNameUsers": [],
-  "pendingGroupInvites": [
-    [
-      "8706075594_1798045904850",
-      {
-        "reqId": "8706075594_1798045904850",
-        "buyerId": 8706075594,
-        "buyerName": "Mancap",
-        "buyerUsername": "@Hahhauahah",
-        "role": "free_update",
-        "productName": "free update sc bug winter"
-      }
-    ]
-  ],
+  "pendingGroupInvites": [],
   "activeInviteLinks": []
 }
