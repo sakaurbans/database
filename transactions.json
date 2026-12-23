@@ -1,7 +1,9 @@
 {
-  "pendingOrders": [
+  "pendingOrders": [],
+  "awaitingProofUsers": [],
+  "devReviewOrders": [
     [
-      8706075594,
+      "8706075594_1798053670037",
       {
         "orderId": "8706075594_1798053670037",
         "buyerId": 8706075594,
@@ -14,21 +16,5 @@
       }
     ]
   ],
-  "awaitingProofUsers": [
-    [
-      8706075594,
-      {
-        "orderId": "8706075594_1798053670037",
-        "buyerId": 8706075594,
-        "buyerName": "Mancap",
-        "buyerUsername": "@Hahhauahah",
-        "type": "panel_pterodactyl",
-        "name": "panel ram 1 GB",
-        "price": "Rp 5.000",
-        "createdAt": 1798053670037
-      }
-    ]
-  ],
-  "devReviewOrders": [],
   "awaitingPanelNameUsers": []
 }
