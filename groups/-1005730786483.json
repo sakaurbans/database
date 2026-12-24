@@ -9,9 +9,7 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": true,
-  "forcesub": [
-    -1003873580718
-  ],
+  "forcesub": [],
   "blocklist": [],
   "filters": {},
   "warns": {},
