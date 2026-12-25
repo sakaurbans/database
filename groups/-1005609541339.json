@@ -3,7 +3,7 @@
     "enabled": true
   },
   "goodbye": {
-    "enabled": false
+    "enabled": true
   },
   "antifoto": false,
   "antivideo": false,
