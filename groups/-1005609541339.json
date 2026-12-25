@@ -9,7 +9,9 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
-  "forcesub": [],
+  "forcesub": [
+    33333334
+  ],
   "blocklist": [
     "jelek"
   ],
