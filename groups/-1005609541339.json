@@ -10,7 +10,9 @@
   "antipesan": false,
   "antiforward": false,
   "forcesub": [],
-  "blocklist": [],
+  "blocklist": [
+    "jelek"
+  ],
   "filters": {},
   "warns": {},
   "muted": [],
