@@ -1,36 +1,22 @@
 {
   "welcome": {
-    "enabled": true
+    "enabled": false
   },
   "goodbye": {
-    "enabled": true
+    "enabled": false
   },
   "antifoto": false,
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
+  "antilink": false,
+  "antibot": false,
   "forcesub": [],
   "blocklist": [],
   "filters": {},
   "warns": {},
   "muted": [],
   "seen_members": [
-    1582961682,
-    1494283956,
-    8221232786,
-    8829138288,
-    8872735892,
-    1087968824,
-    777000,
-    8126322067,
-    8382206492,
-    8708076457,
-    215510847,
-    6316016389,
-    8460255779,
-    1189546122,
-    8048342760,
-    8960053502,
-    9106193253
+    8884344429
   ]
 }
