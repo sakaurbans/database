@@ -64,5 +64,11 @@
     "permanent": false,
     "expiresAt": 1798395044552,
     "isFreeTrial": true
+  },
+  {
+    "id": 7185834024,
+    "permanent": false,
+    "expiresAt": 1798399935463,
+    "isFreeTrial": true
   }
 ]
