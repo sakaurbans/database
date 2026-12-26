@@ -65,7 +65,24 @@
       }
     ]
   ],
-  "awaitingProofUsers": [],
+  "awaitingProofUsers": [
+    [
+      9223206906,
+      {
+        "orderId": "9223206906_1798308773730",
+        "buyerId": 9223206906,
+        "buyerName": "R R",
+        "buyerUsername": "@Invalid67e",
+        "type": "premium",
+        "name": "Premium Permanent",
+        "price": "Rp 12.000",
+        "days": null,
+        "permanent": true,
+        "isFreeTrial": false,
+        "createdAt": 1798308773730
+      }
+    ]
+  ],
   "devReviewOrders": [
     [
       "9106193253_1798268140865",
