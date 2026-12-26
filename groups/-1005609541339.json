@@ -9,7 +9,7 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
-  "antilink": false,
+  "antilink": true,
   "antibot": true,
   "forcesub": [],
   "blocklist": [
