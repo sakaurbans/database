@@ -1,0 +1,22 @@
+{
+  "welcome": {
+    "enabled": false
+  },
+  "goodbye": {
+    "enabled": false
+  },
+  "antifoto": false,
+  "antivideo": false,
+  "antipesan": false,
+  "antiforward": false,
+  "antilink": false,
+  "antibot": false,
+  "forcesub": [],
+  "blocklist": [],
+  "filters": {},
+  "warns": {},
+  "muted": [],
+  "seen_members": [
+    8517150569
+  ]
+}
