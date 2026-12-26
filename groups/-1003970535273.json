@@ -9,12 +9,15 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
+  "antilink": false,
+  "antibot": false,
   "forcesub": [],
   "blocklist": [],
   "filters": {},
   "warns": {},
   "muted": [],
   "seen_members": [
-    1189546122
+    1189546122,
+    9010394686
   ]
 }
