@@ -65,7 +65,24 @@
       }
     ]
   ],
-  "awaitingProofUsers": [],
+  "awaitingProofUsers": [
+    [
+      8070376333,
+      {
+        "orderId": "8070376333_1798270886966",
+        "buyerId": 8070376333,
+        "buyerName": "Admin Sewa Wa",
+        "buyerUsername": "@Jowacuan",
+        "type": "premium",
+        "name": "Premium 2 Hari",
+        "price": "Rp 2.000",
+        "days": 2,
+        "permanent": false,
+        "isFreeTrial": false,
+        "createdAt": 1798270886967
+      }
+    ]
+  ],
   "devReviewOrders": [
     [
       "9106193253_1798268140865",
