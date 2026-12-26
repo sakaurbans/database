@@ -9,6 +9,8 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
+  "antilink": false,
+  "antibot": true,
   "forcesub": [],
   "blocklist": [
     "jelek"
