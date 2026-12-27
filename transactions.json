@@ -63,22 +63,6 @@
         "isFreeTrial": false,
         "createdAt": 1798308773730
       }
-    ],
-    [
-      7185834024,
-      {
-        "orderId": "7185834024_1798338756382",
-        "buyerId": 7185834024,
-        "buyerName": "User Name",
-        "buyerUsername": "-",
-        "type": "premium",
-        "name": "Premium 2 Hari",
-        "price": "Rp 2.000",
-        "days": 2,
-        "permanent": false,
-        "isFreeTrial": false,
-        "createdAt": 1798338756382
-      }
     ]
   ],
   "awaitingProofUsers": [
