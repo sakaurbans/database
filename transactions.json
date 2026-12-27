@@ -79,6 +79,22 @@
         "isFreeTrial": false,
         "createdAt": 1798351691586
       }
+    ],
+    [
+      8678791124,
+      {
+        "orderId": "8678791124_1798352427054",
+        "buyerId": 8678791124,
+        "buyerName": "𝐒𝐄𝐍𝐍𝐓𝐈𝐉𝐈 𝟑𝟎𝟗",
+        "buyerUsername": "@senntiji",
+        "type": "owner",
+        "name": "Owner Permanent",
+        "price": "Rp 20.000",
+        "days": null,
+        "permanent": true,
+        "isFreeTrial": false,
+        "createdAt": 1798352427055
+      }
     ]
   ],
   "awaitingProofUsers": [
