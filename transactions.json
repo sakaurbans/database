@@ -79,6 +79,22 @@
         "isFreeTrial": false,
         "createdAt": 1798351691586
       }
+    ],
+    [
+      9088887665,
+      {
+        "orderId": "9088887665_1798374970918",
+        "buyerId": 9088887665,
+        "buyerName": "𝗦𝘂𝗽𝗲𝗿𝘁𝗵𝗮𝗻𝘇",
+        "buyerUsername": "@Mexxxxxxxxxz",
+        "type": "premium",
+        "name": "Premium Permanent",
+        "price": "Rp 12.000",
+        "days": null,
+        "permanent": true,
+        "isFreeTrial": false,
+        "createdAt": 1798374970918
+      }
     ]
   ],
   "awaitingProofUsers": [
