@@ -97,6 +97,22 @@
         "isFreeTrial": false,
         "createdAt": 1798308773730
       }
+    ],
+    [
+      8882386627,
+      {
+        "orderId": "8882386627_1798351691586",
+        "buyerId": 8882386627,
+        "buyerName": "ᯓ 𝑋𝑙𝑎𝑋𝑧 𝘿' 𝙇𝙪𝙘𝙖̀ 𓇢𓆸 #𝘒3𝘣𝘪",
+        "buyerUsername": "@pinolagibobo",
+        "type": "owner",
+        "name": "Owner Permanent",
+        "price": "Rp 20.000",
+        "days": null,
+        "permanent": true,
+        "isFreeTrial": false,
+        "createdAt": 1798351691586
+      }
     ]
   ],
   "devReviewOrders": [
