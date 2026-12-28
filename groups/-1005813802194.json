@@ -9,6 +9,8 @@
   "antivideo": false,
   "antipesan": false,
   "antiforward": false,
+  "antilink": false,
+  "antibot": false,
   "forcesub": [],
   "blocklist": [],
   "filters": {},
@@ -17,6 +19,7 @@
   "seen_members": [
     1582961682,
     9181815723,
-    8088324385
+    8088324385,
+    1647215189
   ]
 }
