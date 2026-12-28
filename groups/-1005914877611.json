@@ -14,7 +14,9 @@
   "forcesub": [],
   "blocklist": [],
   "filters": {},
-  "warns": {},
+  "warns": {
+    "9063678119": 1
+  },
   "muted": [],
   "seen_members": [
     9005095080,
