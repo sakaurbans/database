@@ -79,22 +79,6 @@
         "isFreeTrial": false,
         "createdAt": 1798351691586
       }
-    ],
-    [
-      8649293184,
-      {
-        "orderId": "8649293184_1798783118931",
-        "buyerId": 8649293184,
-        "buyerName": "Always",
-        "buyerUsername": "@mouththe",
-        "type": "owner",
-        "name": "Owner Permanent",
-        "price": "Rp 20.000",
-        "days": null,
-        "permanent": true,
-        "isFreeTrial": false,
-        "createdAt": 1798783118931
-      }
     ]
   ],
   "awaitingProofUsers": [
